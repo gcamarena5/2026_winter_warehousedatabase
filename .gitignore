@@ -1,0 +1,14 @@
+# Dependencies & build output
+node_modules/
+dist/
+build/
+
+# Secrets & local env files
+.env
+.env.*
+*.pem
+
+# OS & editor noise
+.DS_Store
+Thumbs.db
+.vscode/
